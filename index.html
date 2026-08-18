@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>WhatsApp Clon</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet" 
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+
+<body>
+
+
+<!-- LOGIN -->
+
+<div class="login" id="login">
+
+    <div class="login-box">
+
+        <img src="https://i.pravatar.cc/100?img=15">
+
+        <h1>WhatsApp Clon</h1>
+
+        <input 
+        type="text"
+        id="usuario"
+        placeholder="Usuario">
+
+        <input 
+        type="password"
+        id="password"
+        placeholder="Contraseña">
+
+        <button id="entrar">
+            Iniciar sesión
+        </button>
+
+        <p id="errorLogin"></p>
+
+    </div>
+
+</div>
+
+
+
+
+
+<!-- APLICACIÓN -->
+
+<div class="contenedor" id="app">
+
+
+
+<!-- PANEL IZQUIERDO -->
+
+<aside class="sidebar">
+
+
+<div class="encabezado">
+
+
+<div class="perfil">
+
+<img src="https://i.pravatar.cc/60?img=15">
+
+<h2 id="nombreUsuario">
+WhatsApp
+</h2>
+
+</div>
+
+
+
+<div class="iconos">
+
+<i class="fas fa-circle-half-stroke" id="modoOscuro"></i>
+
+<i class="fas fa-right-from-bracket" id="cerrarSesion"></i>
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="pestañas">
+
+<button class="tab activo">
+Chats
+</button>
+
+<button class="tab">
+Estados
+</button>
+
+<button class="tab">
+Llamadas
+</button>
+
+
+</div>
+
+
+
+
+
+<div class="buscar">
+
+<input 
+type="text"
+id="buscar"
+placeholder="Buscar conversación..."
+>
+
+</div>
+
+
+
+
+
+<div class="crearEstado">
+
+<button id="nuevoEstado">
+➕ Mi estado
+</button>
+
+
+<input 
+type="file"
+id="imagenEstado"
+accept="image/*"
+hidden>
+
+</div>
+
+
+
+
+
+<div class="listaChats">
+
+
+<div class="chat activo" data-chat="Juan">
+
+<img src="https://i.pravatar.cc/60?img=1">
+
+
+<div class="info">
+
+<h4>Juan</h4>
+
+<p>Hola 👋</p>
+
+</div>
+
+
+<span class="hora">
+4:25 PM
+</span>
+
+
+</div>
+
+
+
+<div class="chat" data-chat="Ana">
+
+<img src="https://i.pravatar.cc/60?img=2">
+
+
+<div class="info">
+
+<h4>Ana</h4>
+
+<p>¿Cómo estás?</p>
+
+</div>
+
+
+<span class="hora">
+3:15 PM
+</span>
+
+
+</div>
+
+
+
+<div class="chat" data-chat="Carlos">
+
+<img src="https://i.pravatar.cc/60?img=5">
+
+
+<div class="info">
+
+<h4>Carlos</h4>
+
+<p>Nos vemos.</p>
+
+</div>
+
+
+<span class="hora">
+Ayer
+</span>
+
+
+</div>
+<div class="chat" data-chat="María">
+
+<img src="https://i.pravatar.cc/60?img=9">
+
+<div class="info">
+
+<h4>María</h4>
+
+<p>Hola, ¿qué haces?</p>
+
+</div>
+
+<span class="hora">
+2:30 PM
+</span>
+
+</div>
+
+
+
+
+<div class="chat" data-chat="Pedro">
+
+<img src="https://i.pravatar.cc/60?img=12">
+
+<div class="info">
+
+<h4>Pedro</h4>
+
+<p>Te envié el archivo.</p>
+
+</div>
+
+<span class="hora">
+1:15 PM
+</span>
+
+</div>
+
+
+
+
+<div class="chat" data-chat="Sofía">
+
+<img src="https://i.pravatar.cc/60?img=16">
+
+<div class="info">
+
+<h4>Sofía</h4>
+
+<p>Nos vemos mañana.</p>
+
+</div>
+
+<span class="hora">
+Ayer
+</span>
+
+</div>
+
+
+
+
+<div class="chat" data-chat="Luis">
+
+<img src="https://i.pravatar.cc/60?img=18">
+
+<div class="info">
+
+<h4>Luis</h4>
+
+<p>Todo listo 👍</p>
+
+</div>
+
+<span class="hora">
+Ayer
+</span>
+
+</div>
+
+
+</div>
+
+
+</aside>
+
+<!-- CONVERSACIÓN -->
+
+<main class="conversacion">
+
+
+<div class="barraSuperior">
+
+
+<div class="usuario">
+
+
+<img id="fotoChat" src="https://i.pravatar.cc/60?img=1">
+
+<div>
+
+<h3 id="nombreChat">
+Juan
+</h3>
+
+<small id="estado">
+En línea
+</small>
+
+</div>
+
+
+</div>
+
+
+
+
+<div class="acciones">
+
+<i class="fas fa-video"></i>
+
+<i class="fas fa-phone"></i>
+
+<i class="fas fa-search"></i>
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<!-- MENSAJES -->
+
+<div class="mensajes" id="mensajes">
+
+
+<div class="mensaje recibido">
+
+Hola 👋
+
+<small>
+4:20 PM
+</small>
+
+</div>
+
+
+
+
+<div class="mensaje enviado">
+
+Hola ¿cómo estás?
+
+<small>
+4:21 PM ✔️✔️
+</small>
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+<div id="escribiendo"></div>
+
+
+
+
+
+
+
+<!-- ESCRIBIR MENSAJE -->
+
+
+<div class="escribir">
+
+
+<button id="emoji">
+😊
+</button>
+
+
+
+<button id="adjuntar">
+📎
+</button>
+
+
+
+<input 
+type="file"
+id="archivo"
+hidden
+>
+
+
+
+<input
+type="text"
+id="mensaje"
+placeholder="Escribe un mensaje..."
+>
+
+
+
+<input
+type="file"
+id="imagen"
+accept="image/*"
+hidden
+>
+
+
+
+
+<button id="subirImagen">
+📷
+</button>
+
+
+
+<button id="microfono">
+🎤
+</button>
+
+
+
+<button id="enviar">
+➤
+</button>
+
+
+</div>
+
+
+
+</main>
+
+
+
+
+
+
+</div>
+
+
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>

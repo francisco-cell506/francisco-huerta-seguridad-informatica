@@ -1,0 +1,612 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+
+body{
+    background:#d1d7db;
+    height:100vh;
+    overflow:hidden;
+}
+
+
+/* ================= LOGIN ================= */
+
+
+.login{
+
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#075E54;
+
+}
+
+
+.login-box{
+
+    background:white;
+    width:350px;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 20px #0005;
+
+}
+
+
+.login-box img{
+
+    width:90px;
+    height:90px;
+    border-radius:50%;
+
+}
+
+
+.login-box h1{
+
+    margin:15px 0;
+
+}
+
+
+.login-box input{
+
+    width:100%;
+    padding:12px;
+    margin:8px 0;
+    border-radius:20px;
+    border:1px solid #ccc;
+    outline:none;
+
+}
+
+
+.login-box button{
+
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    border:none;
+    border-radius:20px;
+    background:#25D366;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+
+}
+
+
+.login-box button:hover{
+
+    background:#128C7E;
+
+}
+
+
+#errorLogin{
+
+    color:red;
+    margin-top:10px;
+
+}
+
+
+
+/* OCULTAR APP HASTA LOGIN */
+
+
+#app{
+
+    display:none;
+
+}
+
+
+
+
+/* ================= WHATSAPP ================= */
+
+
+.contenedor{
+
+    display:flex;
+    height:100vh;
+    width:100%;
+
+}
+
+
+
+
+/* SIDEBAR */
+
+
+.sidebar{
+
+    width:32%;
+    min-width:320px;
+    background:white;
+    border-right:1px solid #ddd;
+    display:flex;
+    flex-direction:column;
+
+}
+
+
+
+.encabezado{
+
+    background:#075E54;
+    color:white;
+    padding:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+}
+
+
+
+.perfil{
+
+    display:flex;
+    align-items:center;
+    gap:10px;
+
+}
+
+
+
+.perfil img{
+
+    width:45px;
+    height:45px;
+    border-radius:50%;
+
+}
+
+
+
+.iconos i{
+
+    cursor:pointer;
+    margin-left:15px;
+    font-size:20px;
+
+}
+
+
+
+/* PESTAÑAS */
+
+
+.pestañas{
+
+    display:flex;
+    background:#075E54;
+
+}
+
+
+.tab{
+
+    flex:1;
+    padding:12px;
+    border:none;
+    background:none;
+    color:white;
+    cursor:pointer;
+    font-weight:bold;
+
+}
+
+
+.tab.activo{
+
+    border-bottom:3px solid white;
+
+}
+
+
+
+
+/* BUSCAR */
+
+
+.buscar{
+
+    padding:12px;
+    background:#f0f2f5;
+
+}
+
+
+.buscar input{
+
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:25px;
+    outline:none;
+
+}
+
+
+
+
+
+/* ESTADO */
+
+
+.crearEstado{
+
+    padding:10px;
+    border-bottom:1px solid #ddd;
+
+}
+
+
+.crearEstado button{
+
+    width:100%;
+    padding:12px;
+    border:none;
+    background:#25D366;
+    color:white;
+    border-radius:20px;
+    cursor:pointer;
+
+}
+
+
+
+
+
+/* CHATS */
+
+
+.listaChats{
+
+    overflow-y:auto;
+    flex:1;
+
+}
+
+
+
+.chat{
+
+    display:flex;
+    align-items:center;
+    padding:15px;
+    gap:12px;
+    cursor:pointer;
+
+}
+
+
+.chat:hover{
+
+    background:#f5f5f5;
+
+}
+
+
+
+.chat.activo{
+
+    background:#e9edef;
+
+}
+
+
+
+.chat img{
+
+    width:55px;
+    height:55px;
+    border-radius:50%;
+
+}
+
+
+.info{
+
+    flex:1;
+
+}
+
+
+.info p{
+
+    color:#666;
+    font-size:14px;
+
+}
+
+
+.hora{
+
+    font-size:12px;
+    color:#777;
+
+}
+
+
+
+
+
+/* CONVERSACION */
+
+
+.conversacion{
+
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    background:#ece5dd;
+
+}
+
+
+
+.barraSuperior{
+
+    background:#075E54;
+    color:white;
+    padding:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+}
+
+
+
+.usuario{
+
+    display:flex;
+    align-items:center;
+    gap:10px;
+
+}
+
+
+
+.usuario img{
+
+    width:45px;
+    height:45px;
+    border-radius:50%;
+
+}
+
+
+
+
+.acciones i{
+
+    margin-left:15px;
+    cursor:pointer;
+
+}
+
+
+
+
+
+/* MENSAJES */
+
+
+.mensajes{
+
+    flex:1;
+    padding:20px;
+    overflow-y:auto;
+    background:#ece5dd;
+
+}
+
+
+
+.mensaje{
+
+    max-width:70%;
+    padding:10px;
+    margin:10px 0;
+    border-radius:10px;
+
+}
+
+
+
+.recibido{
+
+    background:white;
+
+}
+
+
+
+.enviado{
+
+    background:#DCF8C6;
+    margin-left:auto;
+
+}
+
+
+
+.mensaje small{
+
+    display:block;
+    text-align:right;
+    color:#777;
+    font-size:11px;
+
+}
+
+
+
+
+
+#escribiendo{
+
+    height:22px;
+    padding-left:15px;
+    color:#666;
+
+}
+
+
+
+
+/* ESCRIBIR */
+
+
+.escribir{
+
+    display:flex;
+    align-items:center;
+    gap:8px;
+    padding:10px;
+    background:white;
+
+}
+
+
+
+.escribir input[type="text"]{
+
+    flex:1;
+    padding:12px;
+    border:none;
+    outline:none;
+    border-radius:25px;
+    background:#f0f2f5;
+
+}
+
+
+
+.escribir button{
+
+    width:42px;
+    height:42px;
+    border:none;
+    border-radius:50%;
+    background:#25D366;
+    color:white;
+    cursor:pointer;
+
+}
+
+
+
+img.imagenChat{
+
+    width:250px;
+    border-radius:10px;
+
+}
+
+
+
+
+
+/* MODO OSCURO */
+
+
+.dark{
+
+    background:#111;
+
+}
+
+
+
+.dark .sidebar{
+
+    background:#202c33;
+    color:white;
+
+}
+
+
+
+.dark .chat{
+
+    color:white;
+
+}
+
+
+
+.dark .mensajes{
+
+    background:#0b141a;
+
+}
+
+
+
+.dark .recibido{
+
+    background:#202c33;
+    color:white;
+
+}
+
+
+
+.dark .escribir{
+
+    background:#202c33;
+
+}
+
+
+
+
+/* MOVIL */
+
+
+@media(max-width:800px){
+
+.sidebar{
+
+    width:100%;
+
+}
+
+
+.conversacion{
+
+    display:none;
+
+}
+
+}
+
+.botonEliminar {
+    width: auto !important;
+    height: auto !important;
+    padding: 0 !important;
+    margin-left: 8px;
+    border: none !important;
+    background: transparent !important;
+    color: #666 !important;
+    cursor: pointer !important;
+    font-size: 13px !important;
+    display: inline-block !important;
+}
+
+.botonEliminar:hover {
+    opacity: 0.6;
+}
